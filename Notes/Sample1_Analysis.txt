@@ -1,0 +1,48 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 ===========================================\
+SAMPLE 1 ANALYSIS\
+===========================================\
+\
+Email Classification:\
+Phishing\
+\
+Risk Level:\
+High\
+\
+Subject:\
+Urgent: Your Account Will Be Locked\
+\
+Summary:\
+The email attempts to scare the recipient into immediately verifying their account through a fake website. It uses urgency, generic wording, and a suspicious URL to steal login credentials.\
+\
+Phishing Indicators Identified:\
+\
+1. Generic greeting ("Dear User")\
+2. Urgent and fear-based language\
+3. Threat of account suspension\
+4. Suspicious URL\
+5. No personalization\
+6. Credential harvesting attempt\
+\
+Header Analysis:\
+\
+\'95 SPF: Not Available\
+\'95 DKIM: Not Available\
+\'95 DMARC: Not Available\
+\
+Reason for Classification:\
+\
+The message is designed to create panic and pressure the victim into clicking a malicious verification link. The sender does not provide any legitimate verification method, making this a classic phishing attempt.\
+\
+Recommended Action:\
+\
+\'95 Do not click the link.\
+\'95 Delete the email immediately.\
+\'95 Report the email to the security team.\
+\'95 Verify account status through the official website only.}

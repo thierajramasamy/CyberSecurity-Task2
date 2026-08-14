@@ -1,0 +1,56 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 ===========================================\
+SAMPLE 3 ANALYSIS\
+===========================================\
+\
+Email Classification:\
+Phishing\
+\
+Risk Level:\
+Critical\
+\
+Subject:\
+Voice Message Access for Clients.Pass-Key-Exception\
+\
+Summary:\
+The email impersonates an internal voice message notification to trick the recipient into opening a malicious attachment.\
+\
+Phishing Indicators Identified:\
+\
+1. SPF authentication failed\
+2. DKIM not configured\
+3. DMARC authentication failed\
+4. Fake internal notification\
+5. Suspicious sender authentication\
+6. Download attachment request\
+7. Obfuscated text\
+8. Fake voice message\
+9. External image loading\
+\
+Header Analysis:\
+\
+SPF:\
+FAIL\
+\
+DKIM:\
+NONE\
+\
+DMARC:\
+FAIL\
+\
+Reason for Classification:\
+\
+The email completely fails all major email authentication mechanisms (SPF, DKIM, and DMARC), indicating that it is not authorized by the claimed domain. It uses spoofing techniques and social engineering to impersonate an internal voice messaging service and persuade the victim to download a malicious attachment.\
+\
+Recommended Action:\
+\
+\'95 Never download the attachment.\
+\'95 Report the email immediately.\
+\'95 Block the sender.\
+\'95 Verify the request through official communication channels.}
